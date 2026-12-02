@@ -103,7 +103,8 @@ quality control. Ground truth is released in **two labels**: as-instructed and
 as-observed (visual result). Per-sample metadata and the dev/test split are included in
 this repository; **the image files are distributed separately** (approximately 4.3 GB):
 
-> **Download**: Baidu Netdisk — *link to be added*
+> **Download** (Baidu Netdisk): <https://pan.baidu.com/s/1mf5aJSUJHMQkmDonGN7CUw?pwd=6s93>
+> Extraction code: `6s93`
 > Layout: `stab_v2/images/{orig,att,mask}_{id}.png`, `stab_v3/images/...`
 > Checksums: `data/checksums.md5` (to be added with the archive)
 
