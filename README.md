@@ -164,6 +164,19 @@ python code/r32_maskrefine.py --eval                # reports bbox-mIoU / real-m
 - Geometric desynchronization (crop / rotation) is intentionally answered with
   abstention rather than a guess; synchronization recovery is future work.
 
+## Cross-distribution and cross-method checks
+
+Two additional checks are included under `code/` and their summaries under `data/`:
+
+| Check | Script | Result |
+|---|---|---|
+| **Cross-distribution** — watermark behavior on Kodak24 (standard image-processing test set, unlike COCO) | `r36_cross_distribution.py` | PSNR 44.5 dB and per-attack recovery within **1.2 points** of the STAB numbers (`data/cross_distribution.json`) |
+| **Newest active-IML baseline** — MaskWM (NeurIPS 2025, `ED_32bits`) under the same paste protocol | `r37_maskwm_eval.py` | payload accuracy **99.4% clean → 49.7% after a real generative edit**; localization IoU **0.963 → 0.0001** (`data/maskwm_eval.json`) |
+
+The MaskWM row is the direct empirical counterpart of this repository's central claim:
+a payload written *inside* the protected region is destroyed together with the region,
+whereas the neighborhood channel keeps the source semantics readable.
+
 ## License
 
 MIT — see `LICENSE`.

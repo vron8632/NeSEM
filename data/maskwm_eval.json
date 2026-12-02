@@ -1,0 +1,8 @@
+{
+  "psnr": 89.1838,
+  "bit_acc_clean": 0.9941,
+  "bit_acc_edited": 0.4969,
+  "iou_clean_gt": 0.9629,
+  "iou_gt": 0.0001,
+  "n": 100
+}
