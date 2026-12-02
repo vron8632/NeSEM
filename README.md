@@ -77,6 +77,13 @@ figs/
   framework.png              # method overview
 ```
 
+## Sample subset
+
+A **50-sample stratified subset** (17 removal / 17 replacement / 17 attribute, each with
+`orig_*`, `att_*`, `mask_*` and a metadata row) ships inside the benchmark archive so the
+annotation quality can be inspected without unpacking everything. The archive itself is
+released upon acceptance of the accompanying paper.
+
 ## Installation
 
 ```bash
